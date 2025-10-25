@@ -1,0 +1,8 @@
+C:\Users\KARA\Documents\Visual Studio 2010\Projects\hesap\hesap\bin\x64\Debug\hesap.exe
+C:\Users\KARA\Documents\Visual Studio 2010\Projects\hesap\hesap\bin\x64\Debug\hesap.pdb
+C:\Users\KARA\Documents\Visual Studio 2010\Projects\hesap\hesap\obj\x64\Debug\hesap.Form1.resources
+C:\Users\KARA\Documents\Visual Studio 2010\Projects\hesap\hesap\obj\x64\Debug\hesap.Resources.resources
+C:\Users\KARA\Documents\Visual Studio 2010\Projects\hesap\hesap\obj\x64\Debug\hesap.vbproj.GenerateResource.Cache
+C:\Users\KARA\Documents\Visual Studio 2010\Projects\hesap\hesap\obj\x64\Debug\hesap.exe
+C:\Users\KARA\Documents\Visual Studio 2010\Projects\hesap\hesap\obj\x64\Debug\hesap.pdb
+C:\Users\KARA\Documents\Visual Studio 2010\Projects\hesap\hesap\obj\x64\Debug\hesap.Form2.resources
